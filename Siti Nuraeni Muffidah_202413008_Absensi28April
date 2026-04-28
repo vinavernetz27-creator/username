@@ -1,0 +1,131 @@
+<!DOCTYPE html> <!-- Deklarasi HTML5 -->
+<html lang="id"> <!-- Bahasa Indonesia -->
+<head> <!-- Bagian head -->
+
+<meta charset="UTF-8"> <!-- Encoding karakter -->
+<title>Manajemen Mahasiswa</title> <!-- Judul halaman -->
+
+<style> /* Mulai CSS */
+
+body { /* Styling body */
+    font-family: Arial, sans-serif; /* Font */
+    background: linear-gradient(90deg, blue, purple); /* Background */
+    display: flex; /* Tengah */
+    justify-content: center; /* Tengah horizontal */
+    margin-top: 50px; /* Jarak atas */
+}
+
+.container { /* Container utama */
+    background: linear-gradient(180deg, #ff00cc, #ff66ff); /* Warna */
+    padding: 25px; /* Padding */
+    border-radius: 15px; /* Sudut */
+    width: 700px; /* Lebar */
+    box-shadow: 0 0 20px rgba(0,0,0,0.3); /* Bayangan */
+    color: white; /* Warna teks */
+}
+
+.form-group { /* Grup input */
+    display: flex; /* Flex */
+    gap: 10px; /* Jarak */
+    margin-bottom: 10px; /* Spasi */
+}
+
+input, select { /* Input & select */
+    flex: 1; /* Lebar penuh */
+    padding: 10px; /* Padding */
+    border-radius: 8px; /* Radius */
+    border: none; /* Hilang border */
+    outline: none; /* Hilang outline */
+}
+
+button { /* Tombol */
+    background: #00c853; /* Warna */
+    color: white; /* Teks */
+    border: none; /* Border */
+    padding: 10px 15px; /* Padding */
+    border-radius: 8px; /* Radius */
+    cursor: pointer; /* Pointer */
+    margin-top: 10px; /* Jarak */
+}
+
+button:hover { /* Hover */
+    background: #00a844; /* Warna hover */
+}
+
+table { /* Tabel */
+    width: 100%; /* Lebar */
+    margin-top: 20px; /* Jarak */
+    border-collapse: collapse; /* Gabung border */
+    background: rgba(255,255,255,0.1); /* Transparan */
+}
+
+th, td { /* Isi tabel */
+    padding: 10px; /* Padding */
+    text-align: center; /* Tengah */
+}
+
+th { /* Header tabel */
+    background: rgba(0,0,0,0.3); /* Warna */
+}
+
+.search { /* Input search */
+    width: 100%; /* Lebar */
+    margin-top: 15px; /* Jarak */
+    padding: 10px; /* Padding */
+    border-radius: 8px; /* Radius */
+    border: none; /* Border */
+}
+
+</style> <!-- Akhir CSS -->
+
+</head> <!-- Akhir head -->
+
+<body> <!-- Mulai body -->
+
+<div class="container"> <!-- Container utama -->
+
+<h2>📌 Manajemen Mahasiswa</h2> <!-- Judul -->
+
+<div class="form-group"> <!-- Grup input -->
+<input type="text" placeholder="NIM"> <!-- Input NIM -->
+<input type="text" placeholder="Nama Lengkap"> <!-- Input nama -->
+</div> <!-- Tutup grup -->
+
+<div class="form-group"> <!-- Grup alamat -->
+<input type="text" placeholder="Alamat"> <!-- Input alamat -->
+</div> <!-- Tutup grup -->
+
+<div class="form-group"> <!-- Grup JK -->
+<select> <!-- Dropdown -->
+<option>-- Pilih Jenis Kelamin --</option> <!-- Default -->
+<option>Laki-laki</option> <!-- Laki -->
+<option>Perempuan</option> <!-- Perempuan -->
+</select> <!-- Tutup select -->
+<input type="password" placeholder="Password"> <!-- Input password -->
+</div> <!-- Tutup grup -->
+
+<button>💾 Simpan Data</button> <!-- Tombol (tidak berfungsi tanpa JS) -->
+
+<input type="text" class="search" placeholder="Cari NIM / Nama"> <!-- Search -->
+
+<h3>📊 Data Mahasiswa</h3> <!-- Judul tabel -->
+
+<table> <!-- Tabel -->
+<thead> <!-- Kepala tabel -->
+<tr> <!-- Baris -->
+<th>No</th> <!-- Kolom -->
+<th>NIM</th> <!-- Kolom -->
+<th>Nama</th> <!-- Kolom -->
+<th>JK</th> <!-- Kolom -->
+<th>Aksi</th> <!-- Kolom -->
+</tr> <!-- Tutup baris -->
+</thead> <!-- Tutup head -->
+
+
+
+</table> <!-- Tutup tabel -->
+
+</div> <!-- Tutup container -->
+
+</body> <!-- Tutup body -->
+</html> <!-- Tutup html -->
